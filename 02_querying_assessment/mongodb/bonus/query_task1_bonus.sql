@@ -7,10 +7,11 @@
 --
 -- Hint: Write a query to find the name and price of all rows in the MenuItems table
 -- where the price is less than 10.
+
 SELECT
-    name,
+    name menu,
     price
-FROM menu_items
+FROM menuitems
 WHERE price < 10;
 
 -- ---------------------------------------------------------------
@@ -22,4 +23,8 @@ WHERE price < 10;
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
--- 
+/*  จากโจทย์ข้อมูลที่ต้องการคือ ชื่อเมนู และ ราคาของเมนู ที่มีราคาน้อยกว่า 10 เหรียญ
+    ต้องเข้าไปดึงข้อมูลจากตาราง menuitems
+    โดยใช้ SELECT ในการเลือกคอลัมน์ที่ต้องการก็คือ ชื่อเมนู และราคา
+    ใช้ WHERE เป็นเงื่อนไขในการ filter ราคาของเมนู
+*/
