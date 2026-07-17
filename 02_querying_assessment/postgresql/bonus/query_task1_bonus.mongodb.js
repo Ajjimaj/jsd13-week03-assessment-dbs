@@ -8,6 +8,16 @@
 // Hint: Write a query on the menu_items collection to find the name and price
 // of all documents where the category is 'Side'.
 
+// use the chrome-burger-db database
+use("chrome-burger-db");
+
+db.menu_items.find(
+  {
+    category: "Side",
+  },
+  { _id: 0, name: 1, price: 1 },
+);
+
 // ---------------------------------------------------------------
 // Your thinking process (required)
 // ---------------------------------------------------------------
@@ -17,4 +27,8 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+/*
+    จากโจทย์ต้องการทราบ ชื่อ และราคาของเมนู ที่เป็น side dishes
+    ต้องดึงข้อมูลทั้งหมดมาจาก menu_items collection โดยใช้ find() ให้เข้าไปหา key category ที่มีเป็น value เป็น 'Side'
+    และเลือกแสดงเฉพาะ field ที่เป็นชื่อเมนู และราคา
+*/
