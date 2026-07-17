@@ -27,8 +27,8 @@ WHERE suppliers.name = 'Freshest Farm Produce';
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
--- ต้องการชื่อวัตถุดิบทั้งหมดที่มาจาก Freshest Farm Produce supplier
--- ตารางที่เกี่ยวข้องที่ต้อง JOIN กันมีอะไรบ้าง? จากที่ดูข้อมูลใน database ก็คือมี Suppliers, Ingredients
--- ดู PK FK จาก ER diagram ว่าต้องใช้ key อะไร ก็คือใช้ supplier_id ในการ JOIN
--- ใช้ SELECT เลือกคอลัมน์ชื่อวัตถุดิบจากตารางวัตถุดิบ และตั้งชื่อใหม่ให้เป็น ingredient_name
--- หลัง JOIN ก็ใช้ WHERE ในการ filter Freshest Farm Produce supplier จากตาราง suppliers
+/*ต้องการชื่อวัตถุดิบทั้งหมดที่มาจาก Freshest Farm Produce supplier
+ตารางที่เกี่ยวข้องที่ต้อง JOIN กันมีอะไรบ้าง? จากที่ดูข้อมูลใน database ก็คือมี Suppliers, Ingredients
+ดู PK FK จาก ER diagram ว่าต้องใช้ key อะไร ก็คือใช้ supplier_id ในการ JOIN
+ใช้ SELECT เลือกคอลัมน์ชื่อวัตถุดิบจากตารางวัตถุดิบ และตั้งชื่อใหม่ให้เป็น ingredient_name
+หลัง JOIN ก็ใช้ WHERE ในการ filter Freshest Farm Produce supplier จากตาราง suppliers*/
