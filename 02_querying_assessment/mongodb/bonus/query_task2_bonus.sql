@@ -13,16 +13,8 @@ SELECT
     orders.order_date,
     orders.total_price
 FROM orders
-
-JOIN 
-
-SELECT
-    concat(st.first_name, ' ', st.last_name) AS full_name,
-    SUM(od.total_price) AS total_order_count
-FROM staff AS st
-LEFT JOIN orders AS od ON od.staff_id = st.staff_id
-GROUP BY 1
-ORDER BY 2 DESC NULLS LAST;
+JOIN staff ON orders.staff_id = staff.staff_id
+WHERE staff.first_name = 'Jane' AND staff.last_name = 'Doe'
 
 -- ---------------------------------------------------------------
 -- Your thinking process (required)
