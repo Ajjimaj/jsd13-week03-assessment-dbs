@@ -9,6 +9,21 @@
 -- for all orders handled by Jane Doe. You will need to join with the Staff table
 -- to filter by the staff member's name.
 
+SELECT
+    orders.order_date,
+    orders.total_price
+FROM orders
+
+JOIN 
+
+SELECT
+    concat(st.first_name, ' ', st.last_name) AS full_name,
+    SUM(od.total_price) AS total_order_count
+FROM staff AS st
+LEFT JOIN orders AS od ON od.staff_id = st.staff_id
+GROUP BY 1
+ORDER BY 2 DESC NULLS LAST;
+
 -- ---------------------------------------------------------------
 -- Your thinking process (required)
 -- ---------------------------------------------------------------
