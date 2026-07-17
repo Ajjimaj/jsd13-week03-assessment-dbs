@@ -8,6 +8,11 @@
 -- Hint: Write a query to find the name of all rows in the Ingredients table
 -- where the stock_level is greater than or equal to 100.
 
+SELECT
+    name
+FROM ingredients
+WHERE stock_level <= 100
+
 -- ---------------------------------------------------------------
 -- Your thinking process (required)
 -- ---------------------------------------------------------------
@@ -17,4 +22,9 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+/*
+    จากโจทย์ข้อมูลที่ต้องการคือ ชื่อของ ingredients ที่มี stock เหลือมากกว่าหรือเท่ากับ 100
+    ต้องเข้าไปดึงข้อมูลจากตาราง Ingredients
+    โดยใช้ SELECT เลือกคอลัมน์ ชื่อของวัตถุดิบ
+    และใช้ WHERE เป็นเงื่อนไขในการ filter stock_level
+*/
