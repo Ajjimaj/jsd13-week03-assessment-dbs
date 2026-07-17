@@ -10,6 +10,19 @@
 // The result should show each staff member's full name and their total order count,
 // ordered by the count in descending order.
 
+// use the chrome-burger-db database
+use("chrome-burger-db");
+
+db.orders.aggregate([
+  {
+    $group: {
+      _id: { fname: "$staff.first_name", lname: "$staff.last_name" },
+      total_order_count: { $sum: 1 },
+    },
+  },
+  { $sort: { total_order_count: -1 } },
+]);
+
 // ---------------------------------------------------------------
 // Your thinking process (required)
 // ---------------------------------------------------------------
@@ -19,4 +32,8 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+/*
+    จากโจทย์ต้องการข้อมูลของ แสดงชื่อ-สกุลของพนักงานที่มียอดขายสูงที่สุด จนถึงพนักงานที่มียอดขายน้อยสุด
+    ใช้ aggreate สำหรับจัดกลุ่ม order ตามชื่อของพนักงาน
+    และเรียงข้อมูล total order count ด้วย .sort โดยเรียงจากมากไปน้อย
+*/
