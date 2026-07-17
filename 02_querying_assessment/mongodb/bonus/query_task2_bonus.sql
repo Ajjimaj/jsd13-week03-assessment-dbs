@@ -25,4 +25,11 @@ WHERE staff.first_name = 'Jane' AND staff.last_name = 'Doe'
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+/*
+    จากโจทย์ข้อมูลที่ต้องการคือ order_date และ total_price ของที่ดูแลโดยพนักงานชื่อ Jane Doe
+    ต้องเข้าไปดึงข้อมูลจากตาราง orders และ staff
+    โดยใช้ SELECT เลือกคอลัมน์ order_date และ total_price จากตารางชื่อ orders
+    จาก ER Diagram ต้อง JOIN ตาราง orders และตาราง staff ด้วย staff_id เพื่อดึงข้อมูลของพนักงานมารวมกับ order
+    และใช้ WHERE เป็นเงื่อนไขในการ filter ชื่อของพนักงานที่ชื่อ Jane Doe 
+    เนื่องจากใน database เก็บข้อมูลชื่อและนามสกุลแยกคอลัมน์กันจึงใช้ AND operator เข้ามาช่วยในการกรองเงื่อนไขให้ทั้งชื่อและนามสกุลต้องเป็นจริงทั้งคู่
+*/
