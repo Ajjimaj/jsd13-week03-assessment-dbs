@@ -6,8 +6,7 @@
 -- Hint: Write a query to find the name and price of all menu items that are in the 'Side' category.
 SELECT 
     name,
-    price,
-    category
+    price
 FROM menuitems
 WHERE category = 'Side'
 
@@ -30,4 +29,4 @@ WHERE category = 'Side'
 -- เข้าไปดึงข้อมูล name, price จากตาราง menuitems ใน field ที่เก็บข้อมูลของ name, price และ side dishes
 -- ใช้ SELECT ในการเลือกคอลัมน์ name price และ category WHERE ในการ filter category
 -- ตอนแรกเราไม่แน่ใจว่าใน category ของ side dishes record ใช้คำว่าอะไรเราเลยเข้าไปดูใน mock-db-sql 04_menu_items ก่อน
--- แล้วค่อยใช้ WHERE category = 'Side' เพื่อ filter 
+-- แล้วค่อยใช้ WHERE category = 'Side' เพื่อ filter
