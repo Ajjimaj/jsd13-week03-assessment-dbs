@@ -7,6 +7,9 @@
 --
 -- Hint: Write a query that uses an aggregate function on the Orders table
 -- to sum the total_price across all orders, returning the result as total_revenue.
+SELECT
+    SUM(total_price) total_revenue
+FROM orders;
 
 -- ---------------------------------------------------------------
 -- Your thinking process (required)
@@ -17,4 +20,9 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+/*
+    จากโจทย์ result ที่ได้ต้องเป็นคอลัมน์ที่ชื่อว่า total_revenue
+    ต้องเข้าไปดึงข้อมูลจากตาราง Orders มา เพื่อดึงข้อมูล total_price มา
+    ใช้ SELECT เพื่อเลือกคอลัมน์ total_price และคลอบด้วย function SUM() เพื่อหาผลรวมของ total_price
+    และตั้งชื่อใหม่ให้คอลัมน์ว่า total_revenue
+*/
