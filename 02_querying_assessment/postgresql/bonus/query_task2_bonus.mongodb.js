@@ -8,6 +8,16 @@
 // Hint: Write a query on the staff collection to find the first_name and last_name
 // of all documents where the role is 'Cook'.
 
+// use the chrome-burger-db database
+use("chrome-burger-db");
+
+db.staff.find(
+  {
+    role: "Cook",
+  },
+  { _id: 0, first_name: 1, last_name: 1 },
+);
+
 // ---------------------------------------------------------------
 // Your thinking process (required)
 // ---------------------------------------------------------------
@@ -17,4 +27,8 @@
 // Write in English or Thai. Do not skip this step.
 //
 // Your thinking:
-//
+/*
+    โจทย์ต้องการข้อมูล ชื่อ-สกุล ของพนักงานทุกคนที่อยู่ในตำแหน่ง cook
+    ต้องเข้าไปดึงข้อมูลทั้งหมดมาจาก staff collection โดยใช้ find() function ให้เข้าไปหา key role: ที่มีเป็น value เป็น 'Cook'
+    และเลือกแสดงเฉพาะ field ที่เป็นชื่อ และนามสกุล
+*/
