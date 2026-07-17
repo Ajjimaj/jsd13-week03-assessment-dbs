@@ -7,6 +7,11 @@
 --
 -- Hint: Write a query to find the name and price of all rows in the MenuItems table
 -- where the price is less than 10.
+SELECT
+    name,
+    price
+FROM menu_items
+WHERE price < 10;
 
 -- ---------------------------------------------------------------
 -- Your thinking process (required)
@@ -17,4 +22,4 @@
 -- Write in English or Thai. Do not skip this step.
 --
 -- Your thinking:
---
+-- 
